@@ -514,6 +514,7 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "fvcore": "ml-systems-optimization",
         "generic-neuromotor-interface": "embodied-ar-robotics",
         "kats": "data-evaluation-science",
+        "loopmap": "vision-video-3d",
         "meshflow": "vision-video-3d",
         "meta-agents-research-environments": "agents-reasoning-rl",
         "mmf": "language-speech-multimodal",
