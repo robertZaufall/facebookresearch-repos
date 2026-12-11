@@ -528,6 +528,11 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "sam2": "vision-video-3d",
         "sam3": "vision-video-3d",
         "schedule_free": "ml-systems-optimization",
+        # Evidence 2026-12-11: universal-brain is a neuroscience foundation
+        # model for EEG/MEG/iEEG/fMRI/fNIRS evaluated on NeuralBench (sibling
+        # of neuroai and brain2qwerty); video-stimulus wording pulled it into
+        # Vision, Video & 3D.
+        "universal-brain": "data-evaluation-science",
         "seamless_communication": "language-speech-multimodal",
         "shaper": "vision-video-3d",
         "spdl": "ml-systems-optimization",
