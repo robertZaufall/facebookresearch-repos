@@ -51714,9 +51714,9 @@
           "stars": 267
         },
         "facebookresearch/DeFormer": {
-          "forks": 16,
+          "forks": 17,
           "pushed_at": "2026-12-17T22:29:06Z",
-          "stars": 227
+          "stars": 230
         },
         "facebookresearch/Ego4d": {
           "forks": 68,
@@ -51805,7 +51805,7 @@
         },
         "facebookresearch/atlas-lean": {
           "forks": 90,
-          "pushed_at": "2026-12-19T06:13:05Z",
+          "pushed_at": "2026-12-19T12:02:58Z",
           "stars": 399
         },
         "facebookresearch/audioseal": {
@@ -51831,7 +51831,7 @@
         "facebookresearch/code-proof": {
           "forks": 35,
           "pushed_at": "2026-12-18T14:59:25Z",
-          "stars": 467
+          "stars": 474
         },
         "facebookresearch/content-seal": {
           "forks": 17,
@@ -51844,7 +51844,7 @@
           "stars": 976
         },
         "facebookresearch/detectron2": {
-          "forks": 7928,
+          "forks": 7927,
           "pushed_at": "2026-12-18T05:54:49Z",
           "stars": 35035
         },
@@ -51856,11 +51856,11 @@
         "facebookresearch/dinov3": {
           "forks": 1029,
           "pushed_at": "2026-11-02T07:32:28Z",
-          "stars": 11948
+          "stars": 11950
         },
         "facebookresearch/fairchem": {
           "forks": 534,
-          "pushed_at": "2026-12-18T20:41:00Z",
+          "pushed_at": "2026-12-19T08:27:25Z",
           "stars": 2394
         },
         "facebookresearch/fairseq2": {
@@ -51869,7 +51869,7 @@
           "stars": 1158
         },
         "facebookresearch/faiss": {
-          "forks": 4726,
+          "forks": 4727,
           "pushed_at": "2026-12-19T05:31:57Z",
           "stars": 42146
         },
@@ -51891,12 +51891,12 @@
         "facebookresearch/loopmap": {
           "forks": 44,
           "pushed_at": "2026-12-18T12:00:37Z",
-          "stars": 803
+          "stars": 805
         },
         "facebookresearch/map-anything": {
           "forks": 315,
           "pushed_at": "2026-12-12T03:02:30Z",
-          "stars": 4120
+          "stars": 4123
         },
         "facebookresearch/meta-agents-research-environments": {
           "forks": 92,
@@ -51906,7 +51906,7 @@
         "facebookresearch/mmf": {
           "forks": 938,
           "pushed_at": "2026-12-16T22:33:39Z",
-          "stars": 5635
+          "stars": 5636
         },
         "facebookresearch/momentum": {
           "forks": 74,
@@ -51924,9 +51924,9 @@
           "stars": 609
         },
         "facebookresearch/neuroai": {
-          "forks": 123,
+          "forks": 125,
           "pushed_at": "2026-12-18T19:23:13Z",
-          "stars": 461
+          "stars": 462
         },
         "facebookresearch/nevergrad": {
           "forks": 390,
@@ -51950,12 +51950,12 @@
         },
         "facebookresearch/project_superdex": {
           "forks": 95,
-          "pushed_at": "2026-12-19T01:46:46Z",
+          "pushed_at": "2026-12-19T11:27:42Z",
           "stars": 911
         },
         "facebookresearch/projectaria_tools": {
           "forks": 139,
-          "pushed_at": "2026-12-17T04:12:24Z",
+          "pushed_at": "2026-12-19T08:19:32Z",
           "stars": 880
         },
         "facebookresearch/pytorch3d": {
@@ -51974,9 +51974,9 @@
           "stars": 365
         },
         "facebookresearch/sam3": {
-          "forks": 1916,
+          "forks": 1919,
           "pushed_at": "2026-12-18T08:50:17Z",
-          "stars": 12579
+          "stars": 12581
         },
         "facebookresearch/scenescript": {
           "forks": 30,
@@ -51984,7 +51984,7 @@
           "stars": 402
         },
         "facebookresearch/seamless_communication": {
-          "forks": 1185,
+          "forks": 1184,
           "pushed_at": "2026-12-07T22:33:21Z",
           "stars": 11924
         },
@@ -52009,14 +52009,14 @@
           "stars": 286
         },
         "facebookresearch/universal-brain": {
-          "forks": 254,
+          "forks": 253,
           "pushed_at": "2026-12-15T18:54:33Z",
-          "stars": 1753
+          "stars": 1755
         },
         "facebookresearch/vggt-omega": {
           "forks": 384,
           "pushed_at": "2026-09-22T23:55:26Z",
-          "stars": 4860
+          "stars": 4861
         },
         "facebookresearch/videoseal": {
           "forks": 115,
@@ -52031,7 +52031,7 @@
         "facebookresearch/vjepa2": {
           "forks": 612,
           "pushed_at": "2026-10-29T05:39:42Z",
-          "stars": 5027
+          "stars": 5029
         },
         "facebookresearch/vrs": {
           "forks": 72,
