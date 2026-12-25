@@ -509,6 +509,12 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "ego4d": "embodied-ar-robotics",
         "eyefultower": "data-evaluation-science",
         "fairchem": "data-evaluation-science",
+        # Evidence 2026-12-25: flow_matching (4.9k stars, back in the catalog
+        # since 2026-12-21) is a general PyTorch library for continuous,
+        # discrete, and Riemannian flow matching with text and image examples;
+        # the vision override term "image" in its description placed the
+        # library under Vision, Video & 3D.
+        "flow_matching": "ml-systems-optimization",
         "fairseq2": "language-speech-multimodal",
         "faiss": "ml-systems-optimization",
         "fvcore": "ml-systems-optimization",
