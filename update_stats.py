@@ -47,15 +47,15 @@ HISTORY_DAYS = 140
 GITHUB_API = "https://api.github.com"
 USER_AGENT = "facebookresearch-repos-catalog"
 AUTO_KEYWORD_TERMS: tuple[tuple[str, tuple[str, ...]], ...] = (
-    ("Computer Vision", ("computer vision", "visual recognition", "image segmentation")),
-    ("3D", ("3d", "three-dimensional", "geometry", "reconstruction")),
+    ("Computer Vision", ("computer vision", "visual recognition", "image segmentation", "spatial intelligence")),
+    ("3D", ("3d", "three-dimensional", "geometry", "reconstruction", "structure-from-motion")),
     ("Video", ("video", "tracking", "temporal")),
     ("AR", ("augmented reality", "project aria", "wearable")),
     ("Speech", ("speech", "asr", "voice")),
     ("Audio", ("audio", "music", "codec")),
     ("NLP", ("natural language", "nlp", "language model")),
     ("Translation", ("translation", "multilingual")),
-    ("Multimodal", ("multimodal", "vision-language", "vision language")),
+    ("Multimodal", ("multimodal", "vision-language", "vision language", "mllm")),
     ("Agents", ("agent", "agents", "agentic")),
     ("Reinforcement Learning", ("reinforcement learning", "contextual bandit")),
     ("Robotics", ("robot", "robotics", "embodied ai")),
@@ -63,7 +63,7 @@ AUTO_KEYWORD_TERMS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("Optimization", ("optimization", "optimizer")),
     ("Benchmark", ("benchmark", "evaluation")),
     ("Dataset", ("dataset", "data set")),
-    ("Science", ("chemistry", "neuroscience", "biology", "scientific")),
+    ("Science", ("chemistry", "neuroscience", "biology", "scientific", "eeg", "fmri", "ieeg", "fnirs")),
     ("Privacy", ("privacy", "anonymization", "watermark")),
     ("Reasoning", ("reasoning", "deep think", "confidence")),
     ("World Model", ("world model", "code world model")),
@@ -493,6 +493,10 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
     ).lower()
     name_overrides = {
         "actionmesh": "vision-video-3d",
+        # Evidence 2026-12-31: actionmeshv2 generates animated 3D meshes or
+        # 3D Gaussians from video, like actionmesh. Its "animation" topic
+        # placed it under Embodied AI, AR & Robotics.
+        "actionmeshv2": "vision-video-3d",
         "augly": "ml-systems-optimization",
         "atlas-lean": "data-evaluation-science",
         "balance": "data-evaluation-science",
